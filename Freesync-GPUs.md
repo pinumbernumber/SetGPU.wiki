@@ -14,4 +14,6 @@ With thanks to Reddit users Cewkie, some_fox, kikimaru024, and Paracelcus.
 * R9 285
 * R9 260X
 * R9 260
+* R7 260X
+* R7 260 
 * HD 7790
